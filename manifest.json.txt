@@ -1,0 +1,15 @@
+{
+  "name": "JY Apps Hub",
+  "short_name": "JY Apps",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c233c",
+  "theme_color": "#0c233c",
+  "icons": [
+    {
+      "src": "hub_icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
